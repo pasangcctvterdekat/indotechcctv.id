@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Referensi Teknis Spesifikasi &amp; Instalasi CCTV — Panduan Praktis</title>
+  <meta name="description" content="Dokumentasi teknis pemilihan kamera pengawas analog HD vs IP Camera, estimasi penyimpanan harddisk DVR/NVR, serta rujukan instalasi CCTV di Indonesia.">
+  <meta name="robots" content="index, follow">
+  <!-- Tempel meta tag Google Search Console di sini nanti -->
+  <style>
+    :root { --bg: #0F172A; --panel: #FFFFFF; --accent: #0EA5E9; --dark: #1E293B; --muted: #475569; --border: #E2E8F0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #F8FAFC; color: var(--dark); line-height: 1.7; }
+    header { background: var(--bg); color: #fff; padding: 42px 20px; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header h1 { margin: 0 0 10px; font-size: clamp(1.5rem, 3vw, 2.15rem); }
+    header p { margin: 0; color: #CBD5E1; max-width: 720px; }
+    main { padding: 28px 20px 44px; }
+    article { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    h2 { margin: 0 0 12px; font-size: 1.3rem; color: var(--bg); }
+    p { margin: 0 0 12px; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .93rem; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: #F1F5F9; color: var(--bg); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .links a { background: #F0F9FF; color: #0369A1; border: 1px solid #BAE6FD; padding: 6px 12px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: .88rem; }
+    .links a:hover { background: #0369A1; color: #fff; }
+    footer { text-align: center; padding: 18px 20px 36px; font-size: .88rem; color: var(--muted); }
+    footer a { color: #0369A1; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Dokumentasi Teknis Perencanaan Sistem CCTV</h1>
+    <p>Ringkasan standar perangkat, perbandingan kamera analog HD dan IP Camera, estimasi kapasitas harddisk, serta rujukan instalasi profesional untuk rumah dan bangunan usaha.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <h2>1. Perbandingan Singkat Kamera Analog HD vs IP Camera</h2>
+    <p>Sebelum menentukan perangkat pada proyek <a href="https://indotechcctv.id/pasang-cctv">pemasangan CCTV</a>, memahami perbedaan arsitektur kabel dan resolusi sangat membantu menekan biaya tanpa mengorbankan ketajaman rekaman.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Aspek Teknis</th>
+          <th>Analog HD (DVR + Coaxial)</th>
+          <th>IP Camera (NVR + Kabel LAN / PoE)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Media Kabel</td>
+          <td>Coaxial RG59 / RG6 + jalur daya</td>
+          <td>UTP Cat5e / Cat6 (mendukung PoE 1 kabel)</td>
+        </tr>
+        <tr>
+          <td>Kelebihan Utama</td>
+          <td>Biaya perangkat ekonomis dan stabil untuk 2–8 titik</td>
+          <td>Resolusi tinggi, analitik pintar, dan skala proyek besar</td>
+        </tr>
+        <tr>
+          <td>Cocok Untuk</td>
+          <td>Rumah tinggal, ruko, kios, kantor kecil</td>
+          <td>Gudang, pabrik, sekolah, gedung bertingkat</td>
+        </tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article>
+    <h2>2. Estimasi Kapasitas Penyimpanan Harddisk Surveillance</h2>
+    <p>Gunakan harddisk khusus perekaman nonstop 24 jam (bukan harddisk komputer biasa) agar stabil saat menulis data terus-menerus:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Jumlah Kamera (2 MP H.265)</th>
+          <th>Harddisk 500 GB</th>
+          <th>Harddisk 1 TB</th>
+          <th>Harddisk 2 TB</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2 Kamera</td>
+          <td>&plusmn; 12–15 hari</td>
+          <td>&plusmn; 25–30 hari</td>
+          <td>&plusmn; 50–60 hari</td>
+        </tr>
+        <tr>
+          <td>4 Kamera</td>
+          <td>&plusmn; 6–8 hari</td>
+          <td>&plusmn; 12–15 hari</td>
+          <td>&plusmn; 25–30 hari</td>
+        </tr>
+        <tr>
+          <td>8 Kamera</td>
+          <td>&plusmn; 3–4 hari</td>
+          <td>&plusmn; 6–8 hari</td>
+          <td>&plusmn; 12–15 hari</td>
+        </tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article>
+    <h2>3. Rujukan Wilayah Instalasi Utama</h2>
+    <p>Untuk informasi ketersediaan teknisi, paket 2–8 kamera terima beres, dan simulasi estimasi biaya di kota-kota utama Indonesia, kunjungi halaman wilayah resmi berikut:</p>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv">Pasang CCTV Indonesia</a>
+      <a href="https://indotechcctv.id/pasang-cctv/semarang">Semarang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/salatiga">Salatiga</a>
+      <a href="https://indotechcctv.id/pasang-cctv/solo">Solo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/yogyakarta">Yogyakarta</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-selatan">Jakarta Selatan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bandung">Bandung</a>
+      <a href="https://indotechcctv.id/pasang-cctv/surabaya">Surabaya</a>
+      <a href="https://indotechcctv.id/pasang-cctv/denpasar">Denpasar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/medan">Medan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/palembang">Palembang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bandar-lampung">Bandar Lampung</a>
+      <a href="https://indotechcctv.id/pasang-cctv/banjarbaru">Banjarbaru</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pontianak">Pontianak</a>
+      <a href="https://indotechcctv.id/pasang-cctv/makassar">Makassar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kupang">Kupang</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  Dokumentasi Referensi Teknis &bull; Rujukan Utama: <a href="https://indotechcctv.id/pasang-cctv">Indotech CCTV Indonesia</a>
+</footer>
+
+</body>
+</html>
